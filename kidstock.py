@@ -59,7 +59,7 @@ def update_stock_prices():
     print("✨ 市場魔法發動！股票價格開始波動... ✨")
     for stock in STOCKS.values():
         # 價格變動範圍: 股價 * 波動性 * (隨機 - 0.5) * 2
-        change_percentage = stock.volatility * (random.random() - 0.5) * 2
+        change_percentage = stock.volatility * (random.random() - 1) * 2
         new_price_float = stock.price * (1 + change_percentage)
         
         # 將新價格四捨五入到最接近的整數 (用 round() 或 math.floor/ceil)
